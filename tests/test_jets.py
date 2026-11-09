@@ -131,6 +131,21 @@ class JetTests(unittest.TestCase):
             write_run_files(path, 2)
             self.assertEqual(jets.herwig_statistics(stats)['cross_section_pb'], 2.)
 
+    def test_herwig_cross_section_with_parenthesized_error(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / 'input.root'
+            write_run_files(path, 40000)
+            stats = path.with_suffix('.out')
+            text = stats.read_text().replace('40000 40000 2.00000e-03',
+                                            '40000 40001 0.43692(2)e-06')
+            stats.write_text(text)
+            result = jets.herwig_statistics(stats)
+            self.assertAlmostEqual(result['cross_section_pb'], 0.00043692)
+            self.assertEqual(result['attempts'], 40001)
+            stats.write_text(text.replace('0.43692(2)e-06', '0.43692oops'))
+            with self.assertRaisesRegex(ValueError, 'cross-section token'):
+                jets.herwig_statistics(stats)
+
     def test_rates_flow_and_empty_pair_selection(self):
         events = [jets.JetEvent(EMPTY, EMPTY, 1.), jets.JetEvent(EMPTY, PAIR, 2.),
                   jets.JetEvent(EMPTY, PAIR*8, -.5)]

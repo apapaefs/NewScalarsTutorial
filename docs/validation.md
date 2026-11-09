@@ -430,3 +430,74 @@ signal run above (seed 22001, R = 0.4):
   commands and overwrite protection. Python 3.9.6 syntax compilation passed
   for the changed analysis and tests; the local runtime suite used Python
   3.12.14 and the package versions recorded above.
+
+## Cut optimization in bb + four leptons
+
+On 9 November 2026 the [cut-optimization lesson](cut_optimization.md) was
+checked with the existing large LHE samples and new local Herwig runs:
+
+- Herwig 7.3.0/ThePEG 2.3.0, with the FastJet, ROOT and HwSim versions recorded
+  above, completed **8,000 signal events** with seed **33001** and **40,000
+  background events** with seed **33002**. There were 8,000 and 40,001 hard-event
+  attempts, respectively. The largest reported four-momentum consistency
+  residuals were 0.348 and 0.482 MeV. This tested the existing local installation;
+  the Timur module commands are the student setup, not a separate installation
+  test performed here.
+- The final Herwig rates were **1.06287e-7 pb** for signal and
+  **0.00043692 pb** for background. Herwig printed the latter as
+  `0.43692(2)e-06` nb. This exposed and fixed a rate-parser error that discarded
+  the exponent when a parenthesized uncertainty was present. A regression test
+  covers that format and malformed tokens; ordinary scientific notation still
+  works. The Herwig rates are used directly, including its event rejection.
+- Executed all four marked analysis commands from the guide, then its extra
+  `"ht": [0, 500]` cut. The baseline, manual selection, validation and HT runs
+  each produced ten PDF/PNG plot pairs, histogram and event CSVs, a cutflow,
+  parameter-point CSV and JSON summary. The scan produced all 27 joint trials
+  and a frozen selection. ROOT files, plots and run reports remain local;
+  the source LHE samples, pilots and model archives were not changed.
+- With split seed 31415, training contains 4,000 signal and 20,000 background
+  records. Exactly four accepted leptons and two accepted truth b-jets select
+  **1,720 signal and 1,113 background** training records. Every cutflow yield
+  was checked against the inclusive subset denominator and the pb-to-fb
+  conversion. All histogram CSV integrals, including JSON flow bins, agree
+  with unit area or the selected expected yield to relative tolerance `1e-12`.
+
+For the supplied grid, the best supported training choice was
+**70 <= m_bb <= 170 GeV**, **380 <= m_4l <= 420 GeV** and **pT(bb) >= 0 GeV**.
+The last bound adds no selection. At 3000 fb^-1 the checked results were:
+
+| Selection and subset | Signal MC | Background MC | S | B | S/sqrt(B) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Object selection, training | 1720 | 1113 | 0.137110 | 72.943794 | 0.016054 |
+| Supplied manual cuts, training | 1153 | 19 | 0.091912 | 1.245222 | 0.082366 |
+| Best supported scan choice, training | 1403 | 14 | 0.111840 | 0.917532 | 0.116758 |
+| Frozen scan choice, validation | 1427 | 16 | 0.113754 | 1.048608 | 0.111086 |
+| Manual cuts plus HT <= 500 GeV, training | 1052 | 19 | 0.083860 | 1.245222 | 0.075151 |
+
+The validation sample has a separate 4,000 signal and 20,000 background
+records. Each half predicts the full-luminosity yield; the two predictions
+are not added. These results are specific to these samples, seeds and cuts.
+The grid was fixed before inspecting validation. An earlier scan of the
+1,000-event shower samples found no choice with ten background MC events
+after selection and correctly wrote no winner.
+
+- All **55 tests** passed locally with Python 3.12.14, NumPy 2.5.3,
+  Matplotlib 3.11.2 and Uproot 5.7.7. Eight new optimization tests cover ROOT
+  lepton reconstruction and padding, charge/flavour multiplicities, acceptance
+  boundaries, joint correlated cuts, luminosity and weight normalization,
+  effective MC counts, empty selections, nonzero flow bins, training/validation
+  separation, source-card provenance, frozen-cut checks and executable guide
+  commands. A ninth added test covers the Herwig rate format above.
+- Python 3.9.6 syntax compilation passed for the analysis and tests. Its full
+  runtime suite was not run locally.
+- Visually inspected the baseline bb and four-lepton mass shapes, the selected
+  bb yield overlay and the scan plot. Labels, units, subset names, legends,
+  error bars, mass peaks and the distinction between ranked and unsupported
+  scan choices were checked.
+
+The current signal gives only **0.318861 events before cuts** at this
+luminosity, and the optimized background expectation is about one event.
+These S/sqrt(B) values illustrate cut optimization; they are not validated
+Gaussian discovery significances. No additional background processes,
+detector effects, systematic-uncertainty model, new parameter points or
+four-dimensional sensitivity scan were evaluated.

@@ -264,3 +264,7 @@ at the end of the input file instead of recycling events.
 **Hand in:** the three jet plots plus HT, the parton/hadron mass overlay, the two
 efficiencies from exercise 2, the signal/background selection table, and a few
 sentences answering the questions.
+
+Continue with [choosing cuts and estimating S/sqrt(B)](cut_optimization.md):
+combine the b-jets and four leptons, calculate expected event yields, and
+check a cut optimization on a separate validation sample.

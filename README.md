@@ -641,11 +641,21 @@ and b-jets, add HT, and compare signal with background. The new
 for each of the three signal stages and 50,000 background events, distributed
 through Git LFS.
 
+## Next exercise: choose cuts and estimate sensitivity
+
+In [the cut-optimization lesson](docs/cut_optimization.md), compare signal and
+background in the bb + four-lepton channel, combine cuts on several observables,
+calculate expected S and B at a chosen luminosity, and maximize S/sqrt(B) over
+a small grid of cuts. A separate validation subset checks the chosen selection.
+The results record the signal's mass, mixing angle and two cubic couplings,
+providing a starting point for a future four-parameter study.
+
 ## Reference material
 
-The manual steps above are the student exercise. The files in `cards/` and
-`scripts/install_model.py` are optional instructor/reproducibility aids and
-are not needed to follow it. Additional details are available in the
+The manual generation steps above are the student exercise. The generator
+cards in `cards/` and `scripts/install_model.py` are optional instructor aids.
+The later cut-optimization lesson uses `cards/analysis/` for student cut choices.
+Additional details are available in the
 [physics notes](docs/physics.md), [validation and troubleshooting](docs/validation.md),
 [source attribution](docs/provenance.md), and [GitHub publishing instructions](docs/publishing.md).
 The model and original tutorial come from

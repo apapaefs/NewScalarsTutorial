@@ -123,11 +123,16 @@ def herwig_statistics(path):
     text = Path(path).read_text()
     match = re.search(r"Statistics for Les Houches event handler 'TutorialLHE':"
                       r".*?Cross-section\s*.*?\(nb\).*?"
-                      r"^Total:\s+(\d+)\s+(\d+)\s+([\d.eE+-]+)", text, re.S | re.M)
+                      r"^Total:\s+(\d+)\s+(\d+)\s+(\S+)", text, re.S | re.M)
     if not match:
         raise ValueError("No completed TutorialLHE statistics in the .out file. Finish the Herwig run.")
     generated, attempts = map(int, match.group(1, 2))
-    xsec = float(match[3]) * 1000.0   # ThePEG prints nb; this tutorial uses pb.
+    # ThePEG may print e.g. 0.43692(2)e-06, with an uncertainty on the mantissa.
+    # Read the WHOLE token: stopping at '(' would discard its exponent.
+    token = match[3]
+    if not re.fullmatch(r'[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:\(\d+\))?(?:[eE][+-]?\d+)?', token):
+        raise ValueError('Invalid Herwig cross-section token in the .out file.')
+    xsec = float(re.sub(r'\(\d+\)', '', token)) * 1000.0  # nb -> pb
     if not math.isfinite(xsec) or xsec <= 0 or attempts < generated:
         raise ValueError("Invalid Herwig event statistics or cross section.")
     return {'generated_events': generated, 'attempts': attempts, 'cross_section_pb': xsec}
