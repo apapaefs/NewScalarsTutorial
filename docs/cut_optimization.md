@@ -177,6 +177,9 @@ and a short explanation of whether the improvement is supported by the statistic
 
 ## Towards the four-parameter study
 
+To see how the inclusive signal rate changes with the two cubic couplings,
+try the [cross-section fit exercise](coupling_contours.md).
+
 The signal rate and efficiency depend on **(m_eta0, theta, lambda_112, lambda_122)**.
 `point_result.csv` records these coordinates from the actual signal LHE card,
 alongside the cuts, luminosity, yields and input checksums:

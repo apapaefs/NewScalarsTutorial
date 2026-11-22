@@ -51,6 +51,11 @@ environment, `python` refers to the Python version we have just selected.
 In a new terminal, return to `NewScalarsTutorial` and run
 `source .venv/bin/activate` again before continuing.
 
+With this Python setup you can also do the
+[15-minute cross-section fit exercise](docs/coupling_contours.md). Check one
+point against MadEvent and plot the production rate as you vary the two
+cubic couplings.
+
 ## Getting started with MadGraph5_aMC and the new scalar model
 
 - Download [MG5_aMC_v3.5.16.tar.gz](https://launchpad.net/mg5amcnlo/3.0/3.5.x/+download/MG5_aMC_v3.5.16.tar.gz)

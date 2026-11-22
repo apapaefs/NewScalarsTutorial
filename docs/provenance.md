@@ -7,6 +7,17 @@ The original repository remains the source for the earlier single-scalar,
 MadSpin and Herwig/HwSim exercises. They are not required for the present
 undecayed two-scalar project.
 
+The [cross-section fit exercise](coupling_contours.md) uses the two evaluators,
+`basis.py`, the two coefficient tables and the differential validation record
+from `CrossSectionFit/` in NewScalars revision
+`5dd2c222d5c5096a419bfce3a8271172a732049a`. The six files are byte-for-byte
+copies of that revision. The exercise loads the differential table, whose bin sums give the
+total production rate for $200\le m_{h_2}\le1000$ GeV and
+$0\le\Gamma_{h_2}/m_{h_2}\le0.10$. The fit covers $0\le\sin\theta\le0.2$
+and $0\le\lambda_{112},\lambda_{122}\le1000$ GeV. The 350 GeV MadEvent
+reference and its integration error are in the `madevent` entry of the
+[validation record](../CrossSectionFit/differential_fit_validation.json).
+
 The model archive is copied unchanged from that repository:
 
 ```text
