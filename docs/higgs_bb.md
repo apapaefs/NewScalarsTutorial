@@ -1,5 +1,9 @@
 # Finding the Higgs in a bottom-quark pair
 
+> **Important — repeat this in every new terminal or SSH session:**
+> [Load and check the tutorial environment](environment.md) before running commands.
+> Use `python` from that environment for the exercises.
+
 In the [four-lepton exercise](four_lepton.md), we reconstructed the new scalar
 from four leptons and left the Higgs undecayed. We now let that Higgs decay:
 

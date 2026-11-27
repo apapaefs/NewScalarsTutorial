@@ -1,5 +1,9 @@
 # Optional: generating the four-lepton sample
 
+> **Important — repeat this in every new terminal or SSH session:**
+> [Load and check the tutorial environment](environment.md) before running commands.
+> Use `python` from that environment for the exercises.
+
 This is a separate extension for students working with an instructor.
 The [main four-lepton exercise](four_lepton.md) uses the supplied sample;
 you can finish all of its analysis tasks without installing or running MadGraph.

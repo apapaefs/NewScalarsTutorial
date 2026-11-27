@@ -1,5 +1,9 @@
 # Larger classroom event samples
 
+> **Important — repeat this in every new terminal or SSH session:**
+> [Load and check the tutorial environment](../docs/environment.md) before running commands.
+> Use `python` from that environment for the exercises.
+
 These independent MadGraph 3.5.16 samples contain **100 times as many events**
 as each corresponding pilot in `examples/`. The 13 TeV benchmark, masses,
 couplings, hard PDFs, scales, cuts and decay-width approximations are unchanged.

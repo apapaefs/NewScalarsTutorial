@@ -1,5 +1,9 @@
 # Optional: generating the Higgs-decay and background samples
 
+> **Important — repeat this in every new terminal or SSH session:**
+> [Load and check the tutorial environment](environment.md) before running commands.
+> Use `python` from that environment for the exercises.
+
 The [student lesson](higgs_bb.md) uses two supplied files. This page is for
 students working with an instructor who want to reproduce them. Install the
 model and MadGraph as described in the main README, activate the Python

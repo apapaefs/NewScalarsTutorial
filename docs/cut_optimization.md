@@ -1,5 +1,9 @@
 # Choosing cuts and estimating sensitivity in bb + four leptons
 
+> **Important — repeat this in every new terminal or SSH session:**
+> [Load and check the tutorial environment](environment.md#herwig-and-jet-lessons-on-timur) before running commands.
+> Use `python` from that environment for the exercises.
+
 We now combine the reconstructed objects from [the jet lesson](jets.md) into
 one analysis. The aim is to choose cuts that improve **S/sqrt(B)**, where **S**
 and **B** are the expected signal and background event counts after all cuts.

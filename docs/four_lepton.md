@@ -1,5 +1,9 @@
 # Finding the new scalar's mass from four leptons
 
+> **Important — repeat this in every new terminal or SSH session:**
+> [Load and check the tutorial environment](environment.md) before running commands.
+> Use `python` from that environment for the exercises.
+
 How can we find the mass of a particle that has already decayed? We use the
 energies and momenta of the particles it produced. This is called
 **reconstructing** its mass.

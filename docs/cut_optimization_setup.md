@@ -1,5 +1,9 @@
 # Instructor notes: cut optimization and parameter scans
 
+> **Important — repeat this in every new terminal or SSH session:**
+> [Load and check the tutorial environment](environment.md) before running commands.
+> Use `python` from that environment for the exercises.
+
 The [student lesson](cut_optimization.md) is a working counting analysis of
 the existing 13 TeV signal and QCD bbZZ background at particle level.
 It uses the same HwSim isolation and truth b tagging as the jet lesson,

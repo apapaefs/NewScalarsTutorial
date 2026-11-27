@@ -1,5 +1,9 @@
 # From bottom quarks to b-jets with Herwig
 
+> **Important — repeat this in every new terminal or SSH session:**
+> [Load and check the tutorial environment](environment.md#herwig-and-jet-lessons-on-timur) before running commands.
+> Use `python` from that environment for the exercises.
+
 In the [previous exercise](higgs_bb.md), two bottom-quark momenta gave a sharp
 Higgs mass. We now pass the same hard process to **Herwig** for parton showering,
 hadronization, hadron decays and the underlying event. **HwSim** groups the

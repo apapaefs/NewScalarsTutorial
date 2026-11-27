@@ -1,5 +1,9 @@
 # Instructor setup: Herwig and HwSim
 
+> **Important — repeat this in every new terminal or SSH session:**
+> [Load and check the tutorial environment](environment.md) before running commands.
+> Use `python` from that environment for the exercises.
+
 The [student jet lesson](jets.md) assumes the software is already installed.
 Its four exercises use pre-generated hard events, so compilation is not part
 of the two-hour session.

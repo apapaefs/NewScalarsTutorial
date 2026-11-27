@@ -1,5 +1,9 @@
 # Student project: associated production of two scalars
 
+> **Important — repeat this in every new terminal or SSH session:**
+> [Load and check the tutorial environment](environment.md) before running commands.
+> Use `python` from that environment for the exercises.
+
 ## Aim
 
 We will generate `g g > h eta0 [noborn=QCD]` events, identify the outgoing

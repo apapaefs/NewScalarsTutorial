@@ -1,5 +1,9 @@
 # NewScalarsTutorial
 
+> **Important — repeat this in every new terminal or SSH session:**
+> [Load and check the tutorial environment](docs/environment.md) before running commands.
+> Use `python` from that environment for the exercises.
+
 Some code and instructions for studying the production of a Higgs boson together
 with a new scalar particle at a proton collider. We will generate events with
 **MadGraph5_aMC@NLO 3.5.16** and then write a small Python analysis to examine

@@ -1,5 +1,9 @@
 # A small sample for the first analysis
 
+> **Important — repeat this in every new terminal or SSH session:**
+> [Load and check the tutorial environment](../docs/environment.md) before running commands.
+> Use `python` from that environment for the exercises.
+
 `gg_h_eta0_pilot.lhe.gz` contains 100 undecayed `g g > h eta0 [noborn=QCD]`
 events generated with MadGraph 3.5.16 on 5 October 2026, using the supplied
 generation and pilot-run cards. Its compressed size is about 14 kB.

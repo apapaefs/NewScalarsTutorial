@@ -1,5 +1,9 @@
 # Where do the cubic couplings suppress scalar-pair production?
 
+> **Important — repeat this in every new terminal or SSH session:**
+> [Load and check the tutorial environment](environment.md) before running commands.
+> Use `python` from that environment for the exercises.
+
 In this 15-minute exercise, use the 13 TeV gluon-fusion fit for $pp\to h h_2$,
 where $h_2$ is the particle called `eta0` in MadGraph. You will plot the
 inclusive production cross section for two on-shell scalars before their decays. Throughout
@@ -9,7 +13,7 @@ and $\Gamma_h=4.1$ MeV.
 
 ## 1. Check one point against MadEvent
 
-Use the [Python environment from the README](../README.md#before-we-start).
+Use the [Python environment for this lesson](environment.md#python-only-lessons).
 Run this block in a terminal from the `NewScalarsTutorial` directory.
 
 ```bash
