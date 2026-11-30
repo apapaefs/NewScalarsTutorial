@@ -501,3 +501,23 @@ These S/sqrt(B) values illustrate cut optimization; they are not validated
 Gaussian discovery significances. No additional background processes,
 detector effects, systematic-uncertainty model, new parameter points or
 four-dimensional sensitivity scan were evaluated.
+
+### Projecting the optimized cuts onto the cubic-coupling plane
+
+The [follow-up exercise](significance_plane.md) was run with the saved training
+cuts and validation yields above, at 13 TeV, $m_{\eta^0}=400$ GeV,
+$\sin\theta=0.2$ and $3000$ fb$^{-1}$. The example gives $B_0=1.048608$ at
+every point. The table compares the reference point with a second point at
+half the reference value of $\lambda_{112}$.
+
+| $(\lambda_{112},\lambda_{122})$ [GeV] | $\Gamma_\eta$ [GeV] | Production fit [fb] | $\mathrm{BR}_{ZZ}/\mathrm{BR}_{ZZ,0}$ | $S$ | $S/\sqrt{B}$ |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| $(100,100)$ | 1.864508 | 0.298282 | 1.000000 | 0.113754 | 0.111086 |
+| $(50,100)$ | 1.282132 | 0.303983 | 1.454225 | 0.168585 | 0.164631 |
+
+The first row reproduces the final validation cutflow. All 2,091 CSV rows
+agreed with the product of the reference yield, the production ratio and
+the branching ratio to relative precision $10^{-12}$. The guide command and
+the student's extra contour were run in a temporary copy, and both plots were
+visually checked. All 58 local tests passed. These projections use the cut
+efficiency measured at the simulated reference point.

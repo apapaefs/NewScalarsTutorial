@@ -666,6 +666,13 @@ result. Then vary the cubic couplings $\lambda_{112}$ and $\lambda_{122}$ and
 use the contour plot to find two coupling pairs that give the same rate.
 [Start the 15-minute fit tutorial](docs/coupling_contours.md).
 
+## Next exercise: map the score of your optimized cuts
+
+Combine the production fit with your validated $b\bar b+4\ell$ yields. Plot
+$S/\sqrt{B}$ as you vary the two cubic couplings at fixed $\eta^0$ mass and
+mixing angle, then mark where the projected score improves by 50%.
+[Start the coupling-plane exercise](docs/significance_plane.md).
+
 ## Reference material
 
 The manual generation steps above are the student exercise. The generator

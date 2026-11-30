@@ -53,3 +53,6 @@ $(\lambda_{112},\lambda_{122})=(40,100)$ GeV.
 
 Hand in both plots, your numerical benchmark check and your answers. The
 [plotting script](../CrossSectionFit/plot_couplings.py) shows how to build the grid.
+
+Next, combine this fit with your optimized cuts to plot the expected
+$S/\sqrt{B}$ across the two couplings. [Continue to the coupling-plane exercise](significance_plane.md).

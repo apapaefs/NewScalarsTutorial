@@ -15,11 +15,13 @@ else:
 
 
 def scan_couplings(fit, mass, width, sintheta, lambda112_values, lambda122_values):
+    """Return production rates in fb for a common width or one width per lambda112."""
+    widths = np.broadcast_to(width, (len(lambda112_values),))
     # Matplotlib reads rows along the vertical axis and columns along the horizontal axis.
     sigma_fb = np.empty((len(lambda122_values), len(lambda112_values)))
     for row, lambda122 in enumerate(lambda122_values):
         for col, lambda112 in enumerate(lambda112_values):
-            sigma_fb[row, col] = 1000 * fit.total.sigma_pb(mass, width, sintheta, lambda112, lambda122)
+            sigma_fb[row, col] = 1000 * fit.total.sigma_pb(mass, widths[col], sintheta, lambda112, lambda122)
     return sigma_fb
 
 

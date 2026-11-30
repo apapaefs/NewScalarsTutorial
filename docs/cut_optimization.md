@@ -183,6 +183,8 @@ and a short explanation of whether the improvement is supported by the statistic
 
 To see how the inclusive signal rate changes with the two cubic couplings,
 try the [cross-section fit exercise](coupling_contours.md).
+Then use your saved cuts and validation yields to
+[plot the score in the coupling plane](significance_plane.md).
 
 The signal rate and efficiency depend on **(m_eta0, theta, lambda_112, lambda_122)**.
 `point_result.csv` records these coordinates from the actual signal LHE card,
