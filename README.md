@@ -659,6 +659,13 @@ a small grid of cuts. A separate validation subset checks the chosen selection.
 The results record the signal's mass, mixing angle and two cubic couplings,
 providing a starting point for a future four-parameter study.
 
+## Next exercise: explore the cross-section fit
+
+Check the fitted production cross section for $pp\to h\eta^0$ against a MadEvent
+result. Then vary the cubic couplings $\lambda_{112}$ and $\lambda_{122}$ and
+use the contour plot to find two coupling pairs that give the same rate.
+[Start the 15-minute fit tutorial](docs/coupling_contours.md).
+
 ## Reference material
 
 The manual generation steps above are the student exercise. The generator
